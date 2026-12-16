@@ -1,0 +1,6 @@
+{
+  "name": "SITAU SMP Negeri 4 Lahomi",
+  "description": "Sistem Informasi Tata Usaha SMP Negeri 4 Lahomi berbasis online untuk pengelolaan kesiswaan, kepegawaian, persuratan otomatis, disposisi, arsip digital, inventaris, keuangan, absensi, dan laporan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
